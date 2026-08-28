@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隐私政策 — docs-automation</title><link rel="stylesheet" href="style.css">
+</head><body><main>
+
+<h1>隐私政策</h1>
+<p class="sub">适用于 docs-automation。最后更新：2026 年 8 月 28 日。</p>
+
+<h2>概述</h2>
+<p>docs-automation（下称「本工具」）是一个在使用者本机运行的开源命令行脚本。本工具<strong>不设服务器，不收集、不传输、不存储任何用户数据到作者控制的任何系统</strong>。所有数据处理都发生在使用者自己的电脑上，以及使用者自己的 Google 账号之内。</p>
+
+<h2>本工具请求的权限</h2>
+<p>本工具仅请求一个 Google OAuth 权限范围：</p>
+<ul>
+  <li><code>https://www.googleapis.com/auth/drive.file</code> —— 创建 Google 云端硬盘文件，以及修改由本应用创建的、或使用者主动通过文件选择器交给本应用的文件。</li>
+</ul>
+<p>本工具<strong>不</strong>请求对使用者云端硬盘全部内容的访问权限，也不请求任何 Google 定义的敏感（sensitive）或受限（restricted）权限范围。本工具无法读取使用者未通过它创建或未主动授予的任何文件。</p>
+
+<h2>数据的存储位置</h2>
+<p>OAuth 授权令牌（access token 与 refresh token）保存在使用者电脑上的本地文件 <code>token.json</code> 中，仅供本工具在后续运行时向 Google 认证使用。该文件不会被上传到任何地方。使用者随时可以删除该文件以撤销本机的授权状态。</p>
+<p>使用者通过本工具创建的文档，存储在使用者自己的 Google 云端硬盘中，受 Google 自身的隐私政策与服务条款约束。</p>
+
+<h2>数据的共享</h2>
+<p>本工具不向任何第三方出售、出租或披露任何数据。唯一的对外数据流向是使用者主动发起的操作：当使用者明确指定某个邮箱地址时，本工具会调用 Google Drive API 将相应文档的权限授予该地址。除此之外本工具不发起任何对外通信，只与 Google 官方 API 端点通信。</p>
+
+<h2>Google API 服务用户数据政策</h2>
+<p>本工具对从 Google API 获取的信息的使用与传输，遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API 服务用户数据政策</a>，包括其中的「有限使用」（Limited Use）要求。</p>
+
+<h2>撤销授权</h2>
+<p>使用者可随时在 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google 账号的第三方应用权限页面</a>移除本工具的访问权限，并删除本机的 <code>token.json</code> 文件。</p>
+
+<h2>本政策的变更</h2>
+<p>如本政策发生变更，更新后的版本将发布在本页面，并更新页首的日期。</p>
+
+<h2>联系方式</h2>
+<p>关于本隐私政策的疑问，请发送至 <a href="mailto:dexternian@gmail.com">dexternian@gmail.com</a>。</p>
+
+<nav><a href="./">首页</a><a href="privacy.html">隐私政策</a><a href="terms.html">服务条款</a></nav>
+</main></body></html>
