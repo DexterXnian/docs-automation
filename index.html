@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>docs-automation</title><link rel="stylesheet" href="style.css">
+</head><body><main>
+
+<h1>docs-automation</h1>
+<p class="sub">一个供个人使用的小工具，用来创建 Google 文档并把编辑权限分享给指定的人。</p>
+
+<h2>这个工具做什么</h2>
+<p>docs-automation 是一个在本机运行的命令行脚本。它可以：</p>
+<ul>
+  <li>创建新的 Google 文档</li>
+  <li>向它创建的文档中追加文字</li>
+  <li>把这些文档的查看或编辑权限授予你指定的邮箱地址</li>
+  <li>列出某个文档当前已授权给谁</li>
+</ul>
+
+<h2>它访问什么数据</h2>
+<p>脚本只请求一个 Google 权限范围：<code>https://www.googleapis.com/auth/drive.file</code>。</p>
+<p>这是 Google 定义的<strong>非敏感</strong>权限，按 Google 的说明，它只允许应用访问「由该应用创建的文件，或用户主动选择交给该应用的文件」。换句话说，这个脚本看不到你 Google 云端硬盘里的其他任何内容 —— 它只能碰自己创建出来的那些文档。</p>
+
+<h2>它在哪里运行</h2>
+<p>脚本完全在使用者自己的电脑上运行。没有服务器，没有托管后端，作者不运营任何接收或存储用户数据的服务。授权凭据保存在使用者本机的 <code>token.json</code> 文件中。</p>
+
+<h2>联系方式</h2>
+<p>问题或反馈请发送至 <a href="mailto:dexternian@gmail.com">dexternian@gmail.com</a>。</p>
+
+<nav><a href="./">首页</a><a href="privacy.html">隐私政策</a><a href="terms.html">服务条款</a></nav>
+</main></body></html>
